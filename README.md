@@ -1,4 +1,4 @@
-# Noise-Robust Speech Command Recognition Using Digital Signal Processing for Wireless Robot Control
+# Real-Time Speech Signal Processing and Noise Reduction for Wireless Robot Control
 
 A voice-controlled wireless robotic vehicle that uses **Digital Signal Processing (DSP)** and **speech command recognition** to control robot movement in noisy environments.
 
