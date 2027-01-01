@@ -64,7 +64,7 @@ TB6612FNG
 ## Project Images
 Robot Prototype
 
-<p align="center"> <img src="images/img1.jpg" width="600"> </p>
+<p align="center"> <img src="images/img.jpg" width="600"> </p>
 
 <p align="center"> <img src="images/img2.jpg" width="600"> </p>
 
